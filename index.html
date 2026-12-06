@@ -12,15 +12,15 @@
 </head>
 <body>
 <h1>Zikr Counter - Privacy Policy</h1>
-<p class="small">Last updated: 20 November 2026</p>
+<p class="small">Last updated: 6 December 2026</p>
 
 <p>Zikr Counter ("the app", by Ghufran Apps) is a tasbih / dhikr counter. This page explains what the app does and does not do with your information.</p>
 
 <h2>Summary</h2>
-<p><strong>The app does not store your personal information on any server, and does not share or sell it.</strong> There is no account, no login, no advertising and no analytics in this version. If you use the optional prayer-times feature, your location is used on your phone to calculate prayer times (see "Location and prayer times" below).</p>
+<p><strong>Your personal counter stays on your phone. We do not sell or share your information, and there is no advertising and no analytics.</strong> There is no account to create and no name, phone number or email is asked. If you use the optional prayer-times feature, your location is used on your phone to calculate prayer times (see "Location and prayer times" below). If you use the optional <em>Group dhikr (Ijtimai Zikr)</em> feature, a limited amount of data is stored on a server, as described in "Group dhikr" below.</p>
 
 <h2>Data stored on your phone</h2>
-<p>Your counts, dhikr list, settings and daily totals are saved <strong>only on your own phone</strong>. They never leave your device. If you uninstall the app, this data is removed with it.</p>
+<p>Your personal counts, dhikr list, settings and daily totals are saved <strong>only on your own phone</strong>. They are not sent to us. If you uninstall the app, this data is removed with it. (Group dhikr is the only feature that sends data to a server, and only if you use it.)</p>
 
 <h2>Volume-button counting (optional)</h2>
 <p>This feature is <strong>off by default</strong>. It starts only after you choose "Turn on" in the app. When it is on, the volume buttons count your dhikr instead of changing the volume, and this also works while the screen is off or locked. The app only registers that a volume button was pressed. It does not read, record or send anything else.</p>
@@ -30,6 +30,19 @@
   <li>During phone calls, or while another app plays audio or video, counting pauses automatically and the volume buttons control the normal volume again.</li>
   <li>With the screen off and no use for about one minute, the app stops listening to save battery.</li>
   <li>To receive volume-button presses while the screen is off, Android requires an active audio session. The app therefore plays a silent (zero-volume) audio stream, only while the screen is off and only when you have turned this feature on. No sound is audible and no audio or microphone input is recorded.</li>
+</ul>
+
+<h2>Group dhikr / Ijtimai Zikr (optional)</h2>
+<p>Group dhikr lets family or friends count one dhikr together and see one shared total. It is used only if you create or join a group. Personal counting works fully without it.</p>
+<ul>
+  <li><strong>No account, no name:</strong> the app signs in anonymously using Google Firebase Authentication. This creates a random anonymous ID for your phone. We do not ask for or store your name, email or phone number.</li>
+  <li><strong>What is stored on the server (Google Firebase / Cloud Firestore):</strong> the group's name, dhikr, optional target and optional intention (niyyat) written by the group creator; the group's shared total and number of members; an invite code; and, for each member, the anonymous ID, join time and the number of counts that member has added to that group.</li>
+  <li><strong>Privacy inside a group:</strong> other members can see only the shared total and the number of members. Your own count in a group is visible only to you in the app and is protected by the database security rules. The app has no ranking, leaderboard or member list.</li>
+  <li><strong>Who can see what a creator writes:</strong> the group name and intention are shown to people who join the group with its invite code. Please do not write personal or sensitive information in them.</li>
+  <li><strong>Counts:</strong> counts you add to a group are sent in small batches. Your personal counter data is not sent.</li>
+  <li><strong>Reports:</strong> if you report a group, the group ID and the reason you choose are saved so that the developer can review it.</li>
+  <li><strong>Deleting your data:</strong> in the Groups screen, "Delete my group dhikr data" removes you from all your groups (your member record is deleted) and deletes your anonymous account. You can also leave a single group at any time. To ask for deletion of a group or any other data, write to the contact address below.</li>
+  <li><strong>Service provider:</strong> this data is processed by Google Firebase as our service provider. It is used only to make Group dhikr work and to keep it secure. It is not sold and not used for advertising.</li>
 </ul>
 
 <h2>Location and prayer times (optional)</h2>
@@ -42,21 +55,21 @@
   <li>You can clear or change the saved location at any time in the prayer settings, or by clearing the app's data.</li>
 </ul>
 
-<h2>Reminders, prayer alerts and alarms (optional)</h2>
-<p>Zikr reminders, jamaat reminders and prayer start alerts are scheduled as local notifications on your phone. They need no internet and no server. You choose for each prayer whether the alert is off, silent or with sound, and you may pick a ringtone from your phone. If you tap the alarm button for a jamaat time, the app only <strong>adds</strong> an alarm in your phone's Clock app; it never changes or deletes your existing alarms.</p>
+<h2>Jamaat alarms (optional)</h2>
+<p>If you tap the alarm button for a jamaat time, the app only <strong>adds</strong> an alarm in your phone's Clock app; it never changes or deletes your existing alarms.</p>
 
 <h2>Permissions the app uses</h2>
 <ul>
   <li><strong>Location (approximate/precise):</strong> only if you choose "Use my location" for prayer times, as described above.</li>
-  <li><strong>Internet:</strong> only for the optional place-name search described above.</li>
+  <li><strong>Internet:</strong> only for the optional place-name search and for Group dhikr, described above.</li>
   <li><strong>Set alarm:</strong> only to add a jamaat alarm to your Clock app when you tap the alarm button.</li>
-  <li><strong>Notifications:</strong> to show a small ongoing notification while volume-button counting is active, and for the reminders and prayer alerts you turn on.</li>
+  <li><strong>Notifications:</strong> to show a small ongoing notification while volume-button counting is active.</li>
   <li><strong>Foreground service (special use):</strong> to keep optional volume-button counting working while the screen is off, only after you turn it on. It is used only for this counting.</li>
   <li><strong>Vibration:</strong> to give a short vibration at the end of a round or when you reach a target.</li>
 </ul>
 
 <h2>Children</h2>
-<p>The app does not knowingly collect any information from anyone, including children.</p>
+<p>The app is not directed at children and does not knowingly collect personal information from anyone, including children. Group dhikr uses only an anonymous ID.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published on this page with a new date.</p>
