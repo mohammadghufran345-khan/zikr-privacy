@@ -43,7 +43,7 @@ a{color:var(--acc)}
 <li>The microphone records only while you are using the speak window or holding the 🎤 button. PromiseAI does not listen in the background.</li>
 <li>The recording is sent over an encrypted connection (HTTPS) to PromiseAI's AI server. The server passes it straight on to Google's Gemini API, which turns it into text and into reminders, notes or khata entries.</li>
 <li>So that the AI can put things in the right place, a little context goes with the recording: the titles, names and times of your open reminders (up to 12), your note topics with a few note titles, the names of the people in your khata, and a few of your earlier corrections. Phone numbers and khata balances are never sent as context.</li>
-<li>Our AI server does not store your audio or the results. It uses a random number created on your phone only to limit how many requests one phone can make. This number does not identify you.</li>
+<li>Our AI server does not store your audio or the results. It keeps only a scrambled code of your phone (made from the Android ID with a one-way hash) and how many AI inputs that phone has used, to apply the free weekly limit and to stop abuse. The code cannot be turned back into your phone's ID and does not tell us who you are.</li>
 <li>Google processes the request under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</li>
 <li>If you enter your own Gemini key in the settings, requests go from your phone directly to Google instead.</li>
 <li>If you choose "AI help" inside a note (for example tidy up or translate), the text of that note is sent the same way.</li>
